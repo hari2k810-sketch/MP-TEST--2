@@ -1,1 +1,55 @@
-# MP-TEST--2
+# MODEL-PRACTICAL-TEST-2
+## DATE:30-11-2026
+## REF.NO:26009013
+## AIM
+
+To sketch the given drawing with dimensions using fusion 360 tool.
+
+## REQUIREMENTS
+
+  1. Autodesk fusion 360
+  2. Windows 10
+  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
+  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+  
+## PROCEDURE
+
+1.	Open new file and then select sketch icon.
+2.	Select the plane for sketching. 
+3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+
+![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+
+4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+
+![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+
+5.	Use inspect feature to measure the dimensions of sketch.
+
+![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+
+6.	After finishing the sketch use finish sketch option to finalize the sketch.
+
+![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+
+7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+
+![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+
+![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+
+
+## SKETCHS
+
+
+<img width="999" height="721" alt="test pic 2" src="https://github.com/user-attachments/assets/de43cc79-7bf2-4cee-9262-9c3120819a95" />
+
+
+
+## OUTPUT
+
+<img width="1252" height="896" alt="mp test 2" src="https://github.com/user-attachments/assets/8de7a716-8b81-44d0-8fe0-d4c2f07a3e49" />
+
+
+
+
